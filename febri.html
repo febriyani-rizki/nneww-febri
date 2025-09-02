@@ -1,0 +1,166 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Elemen utama halaman, dengan bahasa Indonesia -->
+ 
+<head>
+  <meta charset="UTF-8"> <!-- Set karakter encoding ke UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+  <title>Rumah Sakit</title> <!-- Judul tab browser -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet"> <!-- Import font Poppins -->
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script> <!-- Library ikon Feather -->
+
+  <link rel="stylesheet" href="style.css"> <!--Link ke file CSS eksternal-->
+  <style>
+    #gatau {
+  max-width: 600px;                 /* Lebar maksimum hasil */
+  margin: 30px auto;                /* Tengah dan jarak dari atas */
+  background-color: #ffffff;        /* Latar putih */
+  border-left: 6px solid #6c63ff;   /* Garis warna di kiri */
+  padding: 20px 30px;               /* Padding dalam */
+  border-radius: 8px;               /* Sudut membulat */
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1); /* Bayangan halus */
+  color: #333;                      /* Warna teks */
+}
+
+#gatau h2 {
+  margin-top: 0;                    /* Hilangkan margin atas */
+  color: #6c63ff;                   /* Warna judul biru */
+  font-size: 20px;                  /* Ukuran judul */
+  border-bottom: 1px solid #eee;    /* Garis bawah abu muda */
+  padding-bottom: 10px;             /* Jarak ke bawah */
+}
+
+#gatau p {
+  margin: 8px 0;                    /* Jarak atas dan bawah */
+  line-height: 1.5;                 /* Jarak antar baris */
+}
+
+  </style>
+</head>
+
+
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar">
+    <a href="#" class="navbar-logo">Rumah Sakit</a>
+
+    <div class="navbar-nav">
+      <a href="Home.html">Home</a>
+      <a href="Tentang Kami.html">Tentang Kami</a>
+      <a class="tombol" href="Layanan.html">Layanan</a>
+      <a href="Kontak.html">Kontak</a>
+      <a href="Raisya.html">Biodata</a>
+    </div>
+  </nav>
+
+  <!-- ==================== Formulir ==================== -->
+  <div class="Formulir">
+    <h1 style="text-transform: uppercase; text-align:center;">
+      Formulir Pendaftaran Pasien
+    </h1>
+
+    <script>
+    var yakin= confirm("apakah kamu yakin ingin membuka form di page ini ?");
+        if (yakin) {
+            alert('bikin form sendiri ya!');
+        } else {
+        window.location = "https://id.wikipedia.org/wiki/Rapunzel";
+        }
+</script>
+
+    <!-- Form input -->
+    <form id="FormSaya">
+      <!-- <label>Nama Kamu:</label> -->
+      <script>
+        var nama = prompt("Diisi apa nih?", "Contoh (Nama Lengkap :)");
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+<input type="text" id="saya" required>
+
+    <script>
+        var tanggallahir= prompt("Diisi apa nih?", "Contoh (Tanggal lahir :)");
+        document.write("<p><b>"+ tanggallahir +"</b></p>");
+    </script>
+      <input type="text" id="iqal" required>
+      
+      <script>
+        var email = prompt("Diisi apa nih?", "Contoh (email :)");
+        document.write("<p><b>"+ email +"</b></p>");
+    </script>
+<input type="email" id="iqil" required>
+
+      <script>
+        var jeniskelamin= prompt("Diisi apa nih?", "Contoh (Jenis Kelamin :)");
+        document.write("<p><b>"+ jeniskelamin +"</b></p>");
+    </script>
+      <input type="text" id="iqul" required>
+
+    <script>
+        var umur= prompt("Diisi apa nih?", "Contoh (umur :)");
+        document.write("<p><b>"+ umur +"</b></p>");
+    </script>
+      <input type="text" id="iqel" required>
+
+      <script>
+        var nohp= prompt("Diisi apa nih?", "Contoh (No. HP :)");
+        document.write("<p><b>"+ nohp +"</b></p>");
+    </script>
+      <input type="number" id="iqol" required>
+
+      <script>
+        var keluhan= prompt("Diisi apa nih?", "Contoh (keluhan :)");
+        document.write("<p><b>"+ keluhan +"</b></p>");
+    </script>
+      <input type="text" id="ekal" required>
+
+      <script>
+        var NIK= prompt("Diisi apa nih?", "Contoh (NIK :)");
+        document.write("<p><b>"+ NIK +"</b></p>");
+    </script>
+      <input type="number" id="ekil" required>
+
+      <button type="submit">Kirim</button>
+     </form>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div>
+
+  <!-- ==================== Script JavaScript ==================== -->
+  <script>
+    const form = document.getElementById("FormSaya");
+    const hasil = document.getElementById("gatau");
+
+    form.addEventListener("submit", function(event) {
+      event.preventDefault(); // Mencegah halaman reload saat form disubmit
+
+      // Ambil nilai dari semua input
+      const nama = document.getElementById("saya").value;
+      const tanggallahir = document.getElementById("iqal").value;
+      const email = document.getElementById("iqil").value;
+      const jeniskelamin = document.getElementById("iqul").value;
+      const umur = document.getElementById("iqel").value;
+      const nohp = document.getElementById("iqol").value;
+      const keluhan = document.getElementById("ekal").value;
+      const NIK = document.getElementById("ekil").value;
+
+      // Tampilkan data dalam elemen hasil
+      hasil.style.display = "block";
+      hasil.innerHTML = `
+        <h2>DATA PRIBADI</h2>
+        <p><b>Nama Lengkap: </b> ${nama}</p>
+        <p><b>Tanggal lahir: </b> ${tanggallahir} tahun</p>
+        <p><b>hubungi: </b> ${email} tahun</p>
+        <p><b>gender: </b> ${jeniskelamin} tahun</p>
+        <p><b>umur: </b> ${umur} tahun</p>
+        <p><b>Kontak: </b> ${nohp} tahun</p>
+        <p><b>Keluhan: </b> ${keluhan} tahun</p>
+        <p><b>No. KTP: </b> ${NIK} tahun</p>
+      `;
+    });
+  </script>
+</body>
+</html>

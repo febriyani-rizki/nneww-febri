@@ -11,7 +11,7 @@
 
 body {
   font-family: "Poppins", sans-serif; /* Gunakan font Poppins */
-  background-color: #979a9e;          /* Warna latar belakang halaman */
+  background-color: #bad8ff;          /* Warna latar belakang halaman */
   color: #000000;                        /* Warna teks default putih */
   margin: 0;                          /* Hilangkan margin halaman */
   padding: 0;                         /* Hilangkan padding halaman */
@@ -32,7 +32,7 @@ body {
 }
 
 .tombol {
-  background-color: rgb(195, 220, 220); /* Warna latar tombol khusus (tidak umum dipakai di navbar) */
+  background-color: rgb(0, 122, 122); /* Warna latar tombol khusus (tidak umum dipakai di navbar) */
 }
 
 .navbar .navbar-logo {
@@ -144,7 +144,7 @@ button[type="submit"] {
 }
 
 button[type="submit"]:hover {
-  background-color: #574b90;        /* Warna tombol saat hover */
+  background-color: #904b4b;        /* Warna tombol saat hover */
 }
 
 #hasil {
